@@ -28,26 +28,14 @@
 
 Horst AM, Hill AP, Gorman KB (2020). *palmerpenguins: Palmer Archipelago (Antarctica) penguin data*. [DOI 10.5281/zenodo.3960218](https://doi.org/10.5281/zenodo.3960218).
 
-## Структура
+## Домашние задания
 
-- [data/raw/penguins_sample.csv](data/raw/penguins_sample.csv) — первые 10 записей из источника.
-- [notebooks/00_source_probe.ipynb](notebooks/00_source_probe.ipynb) — пробный осмотр в pandas.
-- `data/processed/` и `src/` — папки для обработанных данных и кода следующих этапов.
-- `requirements.txt` и `.gitignore` — зависимости и исключения Git.
+- [ДЗ № 1 — пробный осмотр данных](notebooks/00_source_probe.ipynb) и [первые 10 записей](data/raw/penguins_sample.csv).
+- [ДЗ № 2 — сбор данных](notebooks/README.md) и [сборщик](notebooks/src/collect.py).
+- [ДЗ № 3 — очистка](notebooks/src/clean.py), [отчёт о качестве](notebooks/data/processed/quality_report.json) и [словарь данных](notebooks/docs/data_dictionary.md).
+- [ДЗ № 4 — график и фильтр во Flask](notebooks/hw4/README.md) и [скриншот страницы](notebooks/hw4/preview.png).
+- [Практика № 2 — API и HTML](notebooks/02_api_html_practice.ipynb).
 
-## Запуск на macOS
+## Как запустить
 
-Из корня проекта выполните в терминале:
-
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-jupyter lab
-```
-
-Откройте блокнот из папки `notebooks` и выберите **Kernel → Restart Kernel and Run All Cells**. CSV уже лежит в проекте, поэтому для выполнения ячеек доступ к источнику не нужен.
-
-## Следующий этап
-
-В ДЗ 2 напишу скрипт, который скачает полный CSV, сохранит его без изменений в `data/raw/` и запишет дату получения, число строк и контрольную сумму файла.
+Для ДЗ № 1 откройте JupyterLab из корня проекта. Для ДЗ № 2 и № 3 перейдите в папку `notebooks` и следуйте [инструкции по сбору и очистке](notebooks/README.md). Для ДЗ № 4 используйте [инструкцию по запуску Flask](notebooks/hw4/README.md).

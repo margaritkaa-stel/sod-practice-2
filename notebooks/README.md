@@ -12,7 +12,7 @@
 
 Для всех четырёх этапов проекта использую один открытый файл [penguins.csv](https://raw.githubusercontent.com/allisonhorst/palmerpenguins/main/inst/extdata/penguins.csv) из набора Palmer Penguins. Он содержит наблюдения за тремя видами пингвинов на трёх островах. Файл доступен без регистрации и ключа API. Данные опубликованы под лицензией CC0. [Описание набора и условия использования](https://allisonhorst.github.io/palmerpenguins/).
 
-8 декабря 2026 года я сохранила [первые 10 записей CSV](data/raw/penguins_sample.csv) и изучила их в [блокноте ДЗ № 1](notebooks/00_source_probe.ipynb). Все десять наблюдений относятся к пингвинам Adelie с острова Torgersen за 2007 год. Для сравнения видов нужен полный набор.
+8 декабря 2026 года я сохранила [первые 10 записей CSV](../data/raw/penguins_sample.csv) и изучила их в [блокноте ДЗ № 1](00_source_probe.ipynb). Все десять наблюдений относятся к пингвинам Adelie с острова Torgersen за 2007 год. Для сравнения видов нужен полный набор.
 
 | Поле | Роль в проекте |
 | --- | --- |
@@ -29,6 +29,7 @@ Horst AM, Hill AP, Gorman KB (2020). *palmerpenguins: Palmer Archipelago (Antarc
 Команды выполняются из корня репозитория в терминале macOS или Linux. Нужен Python 3.11 или новее. Рекомендуется Python 3.12.
 
 ```bash
+cd notebooks
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
@@ -77,7 +78,7 @@ python src/clean.py --input data/raw/penguins_20261221T184315_655523Z.csv
 
 ### Запуск в Docker
 
-Запустите Docker Desktop и выполните из корня проекта.
+Запустите Docker Desktop и выполните из папки `notebooks`.
 
 ```bash
 docker compose up --build
@@ -99,4 +100,4 @@ docker compose up --build
 
 ## Практика № 2
 
-[Блокнот по API и HTML](notebooks/02_api_html_practice.ipynb) содержит учебные примеры и пробную загрузку Palmer Penguins. Для очистки в ДЗ № 3 используется только полный снимок проекта.
+[Блокнот по API и HTML](02_api_html_practice.ipynb) содержит учебные примеры и пробную загрузку Palmer Penguins. Для очистки в ДЗ № 3 используется только полный снимок проекта.

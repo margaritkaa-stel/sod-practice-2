@@ -6,7 +6,7 @@
 
 ## Данные
 
-Приложение читает [очищенный CSV](data/penguins_clean.csv) из ДЗ № 3 при запуске. Это копия файла из [предыдущего этапа](../notebooks/data/processed/penguins_clean.csv). Источник — [Palmer Penguins](https://allisonhorst.github.io/palmerpenguins/), Horst, Hill и Gorman (2020). [Исходный CSV](https://raw.githubusercontent.com/allisonhorst/palmerpenguins/main/inst/extdata/penguins.csv).
+Приложение читает [очищенный CSV](data/penguins_clean.csv) из ДЗ № 3 при запуске. Это копия файла из [предыдущего этапа](../data/processed/penguins_clean.csv). Источник — [Palmer Penguins](https://allisonhorst.github.io/palmerpenguins/), Horst, Hill и Gorman (2020). [Исходный CSV](https://raw.githubusercontent.com/allisonhorst/palmerpenguins/main/inst/extdata/penguins.csv).
 
 Одна строка соответствует наблюдению за пингвином. В файле 342 наблюдения за 2007–2009 годы и 9 столбцов. При очистке исключены две строки без массы тела. Два редких значения массы сохранены. Девять пропусков пола на построение графика не влияют. Сбор и очистка выполнены до запуска Flask.
 
@@ -38,10 +38,10 @@ Gentoo также имеет наибольшую медиану в каждом
 
 ## Локальный запуск
 
-Из корня репозитория перейдите в папку `hw4`. Для macOS или Linux рекомендуется Python 3.12.
+Из корня репозитория перейдите в папку `notebooks/hw4`. Для macOS или Linux рекомендуется Python 3.12.
 
 ```bash
-cd hw4
+cd notebooks/hw4
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
